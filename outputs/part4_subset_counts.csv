@@ -1,0 +1,14 @@
+# Samples per project
+project,sample_count
+prj1,384
+prj3,272
+
+# Subjects by response
+response,subject_count
+no,325
+yes,331
+
+# Subjects by sex
+sex,subject_count
+F,312
+M,344
